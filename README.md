@@ -1,14 +1,11 @@
 # Hevellyn Castro
 
 Estudante de Ciência da Computação na Universidade Federal de Goiás (UFG), no 4º período, e técnica
-em Informática pelo Instituto Federal de Goiás (IFG). Trabalho com Python, testes automatizados e
-inteligência artificial aplicada a documentos. Procuro estágio remoto em desenvolvimento, dados ou IA.
+em Informática pelo Instituto Federal de Goiás (IFG). Trabalho com Python. Procuro estágio remoto em desenvolvimento, dados ou IA.
 
 ## O que estou fazendo
 
-- **Pesquisa e desenvolvimento no CEIA/UFG** (Centro de Excelência em Inteligência Artificial):
-  extração de dados de documentos com OCR (reconhecimento óptico de caracteres) e LLMs (modelos
-  de linguagem), com testes automatizados em pytest.
+
 - **Estágio na Faculdade de Odontologia da UFG**: criei o sistema de reserva de salas usado pela faculdade.
 
 ## Projetos em destaque
