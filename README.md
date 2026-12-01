@@ -29,4 +29,4 @@ inteligência artificial aplicada a documentos. Procuro estágio remoto em desen
 
 ## Contato
 
-[LinkedIn](LINK_DO_LINKEDIN) · EMAIL_DE_CONTATO
+[LinkedIn](https://www.linkedin.com/in/hevellyn-karinne-ribeiro-castro-2500a2399/)
