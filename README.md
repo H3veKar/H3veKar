@@ -17,12 +17,7 @@ em Informática pelo Instituto Federal de Goiás (IFG). Trabalho com Python. Pro
 | [projeto-ecommerce](https://github.com/H3veKar/projeto-ecommerce) | API REST de uma loja de filmes, com clientes, pedidos e pagamentos por Pix e cartão | Java 17, Spring Boot |
 | [trampo-livre-ifg](https://github.com/H3veKar/trampo-livre-ifg) | Plataforma que conecta contratantes e freelancers, trabalho final do técnico no IFG, em equipe | Node.js, Express, JavaScript |
 
-## Tecnologias
 
-- **Linguagens:** Python, Java, JavaScript, C++
-- **IA e dados:** TensorFlow, Flower (aprendizado federado), OCR, LLMs
-- **Back-end e web:** Spring Boot, Node.js, Express, HTML, CSS
-- **Ferramentas:** Git, Linux, Docker, pytest
 
 ## Contato
 
